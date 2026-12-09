@@ -1,0 +1,9 @@
+**/.git
+**/node_modules
+**/.next
+**/__pycache__
+**/.venv
+**/.env
+ai/eval/report.md
+ai/documents/*.md
+!ai/documents/README.md
